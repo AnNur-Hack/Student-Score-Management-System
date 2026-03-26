@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Students-Score-Management-System", "Students-Score-Management-System.csproj", "{BA4D8F3F-F8E0-48E6-BA05-FC3F1B8E5DE2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA4D8F3F-F8E0-48E6-BA05-FC3F1B8E5DE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA4D8F3F-F8E0-48E6-BA05-FC3F1B8E5DE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA4D8F3F-F8E0-48E6-BA05-FC3F1B8E5DE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA4D8F3F-F8E0-48E6-BA05-FC3F1B8E5DE2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
